@@ -79,9 +79,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -4977,17 +4977,17 @@ Qiskit 5 Qubits | Quantum CHSH Game
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54707319
 TEST       | NLL 16.54657018
-NEXT       | 11 22 23 26 33 34 37
+NEXT       | 11 x 23 y 33 z 37
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54869354
 TEST       | NLL 16.54805489
-NEXT       | 08 16 21 22 23 35 38
+NEXT       | 08 x 21 y 23 z 38
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54872366
 TEST       | NLL 16.54838430
-NEXT       | 02 07 08 11 23 26 34
+NEXT       | 02 x 08 y 23 z 34
 
 ==================================================================
 """
